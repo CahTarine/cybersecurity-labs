@@ -155,3 +155,16 @@ A máquina virtual disponibilizada pela Cisco foi inicializada com sucesso.
 
 A atividade proporcionou contato prático com diagnóstico de problemas de virtualização, interpretação de logs e gerenciamento de módulos do kernel Linux.
 
+## Evidências
+
+### Log VirtualBox
+
+![Erro_VirtualBox](images/error-virtualbox.png)
+
+### Debug terminal
+
+![Debug_terminal](images/debug-terminal-VB.png)
+
+### Máquina Virtual aberta com sucesso
+
+![sucesso_vm](images/VM-aberta.png)
